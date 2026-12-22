@@ -52,8 +52,5 @@ python dashboard.py
 - DANGER
 - EXTREME DANGER
 
-## Developers
-- M. Ali Mushtaq
-- Awais Raja
 
 **Note:** This project is developed for academic purposes.
