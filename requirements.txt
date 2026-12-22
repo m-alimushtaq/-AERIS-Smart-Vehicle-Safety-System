@@ -1,0 +1,1 @@
+pyserial matplotlib pyttsx3
