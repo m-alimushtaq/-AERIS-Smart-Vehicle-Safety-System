@@ -1,4 +1,3 @@
-# -AERIS-Smart-Vehicle-Safety-System
 
 # AERIS – Smart Vehicle Gas Detection System
 
